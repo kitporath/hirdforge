@@ -1,5 +1,7 @@
 # Hirdforge
 
+> **Looking for the standalone open-source desktop & local app?** See **[Hirdforge Workbench (`v0.1.0-alpha`, Apache-2.0)](https://github.com/sovereignty-labs/hirdforge-workbench)** under [Sovereignty Labs](https://sovereignty-labs.com/workbench/). This repository is the earlier Kubernetes gateway extract from August 2026.
+
 A platform for running fleets of AI coding agents under human supervision. A gateway UI
 and API, agent binaries that execute model-driven work, and a lockbox service that gates
 write-capable external integrations behind approval flows.
